@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscorp Industries</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" type="text/css" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="#inicio">
+                <img src="img/logo-oscorp.png" alt="OSCORP INDUSTRIES">
+            </a>
+        </div>
+
+        <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+        <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir Menu">
+            <i class="ph-list">&#9776;</i>
+        </label>
+
+        <nav>
+            <a href="#inicio" class="active">Início</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#pesquisa">Pesquisa</a>
+            <a href="#inovacao">Inovação</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+<!-- HERO SECTION -->
+<section class="hero" id="inicio">
+    <div class="hero-bg">
+        <!-- Cenário 1: Fachada/Prédio da Oscorp (Alterna por tamanho de tela) -->
+        <picture>
+            <source media="(max-width:768px)" srcset="img/banner-mobile.jpg">
+            <source media="(max-width:1024px)" srcset="img/banner-tablet.jpg">
+            <img src="img/banner-desktop.jpg" alt="Oscorp Industries Building">
+        </picture>
+        
+        <!-- Cenário 2: Laboratórios Internos (Alterna por tamanho de tela) -->
+        <picture>
+            <!-- Mobile: Especialista em Robótica (watermarked_img_17548182258511679427.png) -->
+            <source media="(max-width:768px)" srcset="img/banner-interior-mobile.jpg">
+            
+            <!-- Tablet: Laboratório 3 Tanques (watermarked_img_11013346547179497345.png) -->
+            <source media="(max-width:1024px)" srcset="img/banner-interior-tablet.jpg">
+            
+            <!-- Desktop: Laboratório Central (image_389e7a.jpg) -->
+            <img src="img/banner-interior-desktop.jpg" alt="Oscorp Industries Laboratory">
+        </picture>
+    </div>
+    
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <span class="tag slide-in-left">Líder Global em Inovação</span>
+        <h1 class="fade-in-up">
+            O FUTURO É PROJETADO.
+            <span>NÓS CONSTRUÍMOS.</span>
+        </h1>
+        <p class="fade-in-up delay-1">Pesquisa avançada, biotecnologia, inteligência artificial e engenharia de ponta para transformar ideias em soluções reais.</p>
+        <div class="buttons fade-in-up delay-2">
+            <a href="#tecnologias" class="btn-primary">Explorar Tecnologias</a>
+            <a href="#inovacao" class="btn-secondary">Saiba Mais</a>
+        </div>
+    </div>
+</section>
+    <!-- CAROUSEL SECTION (TECNOLOGIAS) -->
+    <section class="carousel-section" id="tecnologias">
+        <div class="carousel-header">
+            <span class="tag">O Futuro é Agora</span>
+            <h2>Iniciativas Globais</h2>
+            <p>Avanços que redefinem os limites da ciência humana e da tecnologia aplicada.</p>
+        </div>
+
+        <div class="carousel-container">
+            <div class="card">
+                <div class="card-image"><img src="img/biotec.jpg" alt="Biotecnologia"></div>
+                <div class="card-content">
+                    <h3>Biotecnologia</h3>
+                    <p>Pesquisas em regeneração celular, curas genéticas e o projeto de simbiose avançada.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="img/iapreditiva.jpg" alt="IA Preditiva"></div>
+                <div class="card-content">
+                    <h3>IA Preditiva</h3>
+                    <p>Redes neurais adaptativas que preveem falhas estruturais e diagnósticos em milissegundos.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="img/nanomateriais.jpg" alt="Nanomateriais"></div>
+                <div class="card-content">
+                    <h3>Nanomateriais</h3>
+                    <p>Polímeros super-resistentes, trajes adaptativos e biocabos com resistência superior ao aço.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="img/pesglobal.jpg" alt="Pesquisa Global"></div>
+                <div class="card-content">
+                    <h3>Pesquisa Global</h3>
+                    <p>Laboratórios de contenção máxima operando 24/7 em parcerias internacionais de ponta.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="img/robotica.jpg" alt="Robótica"></div>
+                <div class="card-content">
+                    <h3>Robótica</h3>
+                    <p>Membros biônicos com interface neural direta e exoesqueletos de assistência avançada.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="img/energialimpa.jpg" alt="Energia Clean"></div>
+                <div class="card-content">
+                    <h3>Energia Limpa</h3>
+                    <p>Reatores de fusão autossustentáveis para uma descarbonização em escala global.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="img/cyberseg.jpg" alt="Cibersegurança"></div>
+                <div class="card-content">
+                    <h3>Cibersegurança</h3>
+                    <p>Criptografia quântica impenetrável para proteção da infraestrutura de megacorporações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO & GRID SECTION (PESQUISA) -->
+    <section class="info-section" id="pesquisa">
+        <div class="info-content">
+            <div class="carousel-header" style="margin-bottom: 50px;">
+                <span class="tag">Desenvolvimento Contínuo</span>
+                <h2>Pesquisa & Experimentos</h2>
+            </div>
+            <div class="grid-3">
+                <!-- CARD 1: Química Sintética -->
+                <div class="grid-item">
+                    <div class="item-header">
+                        <span class="tech-code">EXP // OSC-01</span>
+                    </div>
+                    <h4>Química Sintética</h4>
+                    <p>Desenvolvimento de soros adaptativos e neurotoxinas controladas.</p>
+                    <div class="item-footer">
+                        <!-- Novo Botão com Classes de Hover -->
+                        <div class="access-button access-button-cyan">Acesso: Nível 5</div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: Genética Cruzada -->
+                <div class="grid-item">
+                    <div class="item-header">
+                        <span class="tech-code">EXP // OSC-02</span>
+                    </div>
+                    <h4>Genética Cruzada</h4>
+                    <p>Mapeamento de DNA de aracnídeos e répteis para uso médico militar.</p>
+                    <div class="item-footer">
+                        <!-- Novo Botão Vermelho com Classes de Hover -->
+                        <div class="access-button access-button-critical">Classe: Crítico</div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Propulsão Iônica -->
+                <div class="grid-item">
+                    <div class="item-header">
+                        <span class="tech-code">EXP // OSC-03</span>
+                    </div>
+                    <h4>Propulsão Iônica</h4>
+                    <p>Planadores e turbinas compactas de alta performance.</p>
+                    <div class="item-footer">
+                        <!-- Novo Botão com Classes de Hover -->
+                        <div class="access-button access-button-cyan">Acesso: Nível 4</div>
+                    </div>
+                </div>
+            </div> <!-- Fim da grid-3 -->
+        </div>
+    </section>
+
+    <!-- INOVAÇÃO SECTION -->
+    <section class="info-section dark" id="inovacao">
+        <div class="info-content dual-layout">
+            <div class="dual-text">
+                <span class="tag">Visão de Futuro</span>
+                <h2>Inovação Sem Limites</h2>
+                <p>Na Oscorp, não acreditamos no impossível. Acreditamos no desenvolvimento contínuo. Com recursos robustos, nossas mentes mais brilhantes têm passe livre para redefinir as barreiras da tecnologia tradicional em prol da evolução biológica e tecnológica.</p>
+                <p>Nossos projetos de inovação já renderam milhares de patentes globais, moldando o ecossistema corporativo e científico mundial.</p>
+            </div>
+            <div class="dual-image glow-box">
+                <img src="img/iapreditiva.jpg" alt="Inovação Oscorp">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO SECTION -->
+    <section class="info-section" id="contato">
+        <div class="info-content text-center">
+            <span class="tag">Conecte-se</span>
+            <h2>Entre em Contato</h2>
+            <p>Interessado em nossas tecnologias ou parcerias estratégicas? Contate nossos laboratórios.</p>
+            
+            <form class="contact-form" onsubmit="event.preventDefault();">
+                <input type="text" placeholder="Nome Completo" required>
+                <input type="email" placeholder="E-mail Corporativo" required>
+                <textarea placeholder="Mensagem / Proposta" rows="4" required></textarea>
+                <button type="submit" class="btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- MAIN FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <img src="img/logo-oscorp.png" alt="Oscorp Industries" class="footer-logo">
+                <span class="footer-copy">&copy; 2026 Oscorp Industries. Todos os direitos reservados. <br> Desenvolvido por: Giovanna Ramos Valério</span>
+            </div>
+            <div class="footer-center">
+                <p class="footer-quote">"O futuro não é algo que esperamos. É algo que construímos."</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
